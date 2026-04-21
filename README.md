@@ -118,4 +118,20 @@ library-api/
 ```
 
 ---
+OUTPUT
 
+<img width="1887" height="861" alt="Image" src="https://github.com/user-attachments/assets/ab53717d-2174-42cb-8614-3160aae8b2f0" />
+
+Books End Points
+
+<img width="1881" height="825" alt="Image" src="https://github.com/user-attachments/assets/9f552112-e07a-4b90-9577-5516e0dad27b" />
+
+Members End Points
+
+<img width="1908" height="876" alt="Image" src="https://github.com/user-attachments/assets/02536068-0abb-42d1-9af1-92557e6e5f65" />
+
+Loan End Points
+
+<img width="1860" height="839" alt="Image" src="https://github.com/user-attachments/assets/188765d1-04cd-4a5a-9411-9aeea1c5f2a6" />
+
+Stats End Points
