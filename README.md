@@ -118,7 +118,7 @@ library-api/
 ```
 
 ---
-OUTPUT
+## OUTPUT
 
 <img width="1887" height="861" alt="Image" src="https://github.com/user-attachments/assets/ab53717d-2174-42cb-8614-3160aae8b2f0" />
 
